@@ -28,6 +28,12 @@
 dotnet add package Microsoft.EntityFrameworkCore.SqlServer
 dotnet add package Microsoft.EntityFrameworkCore.Design
 dotnet tool install --global dotnet-ef
+
+```
+
+```powershell
+Install-Package Microsoft.EntityFrameworkCore.SqlServer
+Install-Package Microsoft.EntityFrameworkCore.Tools
 ```
 
 `SqlServer` — провайдер для вашей БД (`COMP11A1\SQLEXPRESS`). `Design` нужен для миграций. `dotnet-ef` — инструмент командной строки.
