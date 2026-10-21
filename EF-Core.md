@@ -316,5 +316,13 @@ dotnet ef database update
 
 ---
 
+```cs
+using (var scope = app.Services.CreateScope())
+{
+    var db = scope.ServiceProvider.GetRequiredService<CollegeDbContext>();
+    db.Database.EnsureCreated();
+}
+```
+
 
 
